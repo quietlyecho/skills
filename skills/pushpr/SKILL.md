@@ -55,7 +55,8 @@ what the commit contains.
   (`.env`, keys, credentials) or a build/cache artifact, and mention what
   you left out in the final report.
 
-Skip to step 4 if there is nothing to commit.
+Skip to step 4 if there is nothing to commit. If there are also no
+commits ahead of the default branch, stop instead.
 
 ## 3. Commit
 
